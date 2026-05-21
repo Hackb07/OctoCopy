@@ -13,7 +13,7 @@ Enter a product and target audience, get back three pieces of ready-to-use marke
 | **Ad Headline** | Under 10 words, benefit-driven, punchy |
 | **Call to Action** | 4–6 words, action-oriented, urgent but natural |
 
-**The Octopus 🐙**  
+**The Octopus **  
 The octopus is your companion through the app — it's neutral on the form, thinking while the API runs, happy when results arrive, and sad if something goes wrong. Rendered in orange `#FF7A00`.
 
 **Save to disk**  
@@ -24,15 +24,15 @@ Press `s` on the results screen and a JSON file is written straight to **`Market
 ```mermaid
 flowchart TD
     S([Launch]) --> C{Config exists?}
-    C -- No --> K["Key Input<br/>🐙neutral"]
+    C -- No --> K["Key Input<br/>neutral"]
     K --> F
     C -- Yes --> F
 
-    F["Form<br/>🐙neutral"] --> E{User presses Enter?}
+    F["Form<br/>neutral"] --> E{User presses Enter?}
     E -- No --> F
     E -- Yes --> L
 
-    L["Loading<br/>🐙thinking"] --> G
+    L["Loading<br/>thinking"] --> G
     G{Go spawns python} --> PY
 
     PY[generate.py] --> OA[OpenRouter POST]
@@ -40,8 +40,8 @@ flowchart TD
     J --> G
 
     G --> V{Valid?}
-    V -- No --> ERR["Error<br/>🐙sad"]
-    V -- Yes --> R["Results<br/>🐙happy"]
+    V -- No --> ERR["Error<br/>sad"]
+    V -- Yes --> R["Results<br/>happy"]
 
     R --> N{Action}
     N -- Enter --> F
